@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffbf6">
+<meta name="description" content="A quiet campsite for Vaa. Istirahat sebentar, temani cuking, atau cari bintang favoritmu.">
+<title>A Little Corner for You</title>
+<link rel="icon" href="cat.svg">
+<link rel="preload" as="image" href="assets/camp.webp">
+<link rel="preload" as="font" type="font/woff2" href="assets/fraunces.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="messages.js"></script>
+<script defer src="timer.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="home">
+<a href="#feelings" class="skip">Langsung ke suasana hati</a>
+<header>
+<div class="bar wrap">
+<a class="brand" href="#home"><img src="cat.svg" alt="" width="48" height="43">Vaa’s Corner</a>
+<nav id="nav" aria-label="Menu utama">
+<a href="#home" class="active">Home</a>
+<a href="#joys">Little Joys</a>
+<a href="#focus">Laprak Mode</a>
+<a href="#sky">Stargazing</a>
+</nav>
+<div class="controls">
+<button id="sound" aria-label="Musik latar" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10M21 10v4"/></svg><span>Sound off</span></button>
+<button id="theme" aria-label="Mode malam" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/><path d="M17 2v6m-3-3h6"/></svg></button>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="greeting">
+<div class="scene"></div>
+<div class="fireflies" aria-hidden="true"></div>
+<div class="wrap intro">
+<h1 id="greeting" lang="en">Welcome back,<br><span>Vaa! <b>^^</b><svg viewBox="0 0 150 16" class="line"><path d="M3 13Q53 -2 145 7M32 14Q85 6 130 12"/></svg></span></h1>
+<p lang="en">The world can be exhausting sometimes,<br> so I made a little corner of it just for you.</p>
+<button class="primary" id="compliment"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/><path fill="#ffd4e4" stroke="none" d="M12 10c-4-4-8 1 0 6 8-5 4-10 0-6"/></svg>Today’s compliment <span aria-hidden="true">→</span></button>
+</div>
+<button id="pet" aria-label="Elus kucing di depan tenda"></button>
+<svg class="wave" viewBox="0 0 1440 55" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 Q120 -8 280 20 T590 25 Q755 1 920 28 T1220 24 Q1330 1 1440 17 V55H0Z"/></svg>
+</section>
+<section class="wrap center" id="feelings">
+<h2 class="decor" lang="en">How are you feeling?</h2>
+<p>Pilih yang paling kamu rasain sekarang.</p>
+<div id="moods"></div>
+</section>
+<section class="wrap center" id="joys">
+<h2>Little Joys</h2>
+<p>Hal-hal kecil buat nemenin hari kamu.</p>
+<div id="stations"></div>
+</section>
+<section class="wrap" id="focus">
+<div class="study">
+<div><span class="kicker">Teman belajar</span>
+<h2>Laprak Survival Mode</h2>
+<p id="pep">Mulai dari bagian termudah dulu. Satu paragraf juga kemajuan, Vaa.</p></div>
+<div class="clock">
+<div class="choice" aria-label="Pilih sesi"><button data-time="25" aria-pressed="true">25 min</button><button data-time="10" aria-pressed="false">10 min</button><button data-time="5" aria-pressed="false">Jeda 5 min</button></div>
+<output id="readout" aria-live="off">25:00</output>
+<div><button class="primary" id="start">Mulai fokus</button><button id="reset" class="round" aria-label="Reset timer">↺</button></div>
+</div>
+</div>
+</section>
+<section id="sky" class="center">
+<div class="wrap">
+<h2>Stargazing Corner</h2><p>Sentuh satu bintang, ada pesan kecil di sana.</p>
+<div id="stars"></div>
+<p id="wish" aria-live="polite">Langit malam ini milikmu, Vaa.</p>
+</div>
+</section>
+<section id="letter" class="wrap center">
+<button id="secret" aria-label="Buka pesan rahasia di amplop"><svg viewBox="0 0 64 54"><rect x="5" y="12" width="54" height="37" rx="5" fill="#f7deff"/><path d="m6 46 22-19q4-3 8 0l22 19" fill="#ffebf4"/><path d="m6 15 22 16q4 3 8 0l22-16" fill="#fff8eb"/><path d="M32 27c-7-9-18 1 0 11 18-10 7-20 0-11Z" fill="#ff99b5"/></svg></button>
+<p lang="en">Whenever the world feels a little too exhausting, remember that you deserve kindness, happiness, and rest.</p>
+<p lang="en">Keep being yourself, Vaa. I'm proud of you. ^^</p>
+<span>— Glasher </span>
+</section>
+</main>
+<dialog aria-labelledby="dialogTitle">
+<button class="round" id="close" aria-label="Tutup">×</button>
+<div id="content"></div>
+</dialog>
+<div id="toast" role="status"></div>
+</body></html>
