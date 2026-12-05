@@ -41,7 +41,7 @@ const stations = [
   ['cuking','Emergency Cuking','#f4e8fd','Panggil bala bantuan'],
   ['wafer','Beng-Beng Energy','#ffecdb','Isi ulang energi'],
   ['tea','Independent Woman','#ffe8f0','Pengingat kecil buatmu'],
-  ['prayer','A Little Prayer','#e9e8fc','Doa untuk Vaa']
+  ['prayer','A Little Prayer','#e9e8fc','Doa untuk Dwiva']
 ];
 const notes = {
   cuking:[
